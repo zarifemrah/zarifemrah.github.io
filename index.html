@@ -209,8 +209,6 @@
                          
                          <div class="mt-8">
                              <h4 class="text-xl font-bold mb-2">Career Timeline</h4>
-                             <button id="careerInsightsBtn" class="gemini-btn career-insights-btn">✨ Get AI Insights on Career Path</button>
-                             <div id="careerInsightsOutput" class="mt-2"></div>
                              <div id="timeline-container" class="relative border-l-2 border-gray-200 pl-8 space-y-8 mt-6">
                              </div>
                          </div>
@@ -670,16 +668,6 @@
              }
  
              fetchBlogPosts();
- 
-             const careerInsightsButton = document.getElementById('careerInsightsBtn');
-             if (careerInsightsButton) {
-                 careerInsightsButton.addEventListener('click', function() {
-                     const careerInsightsOutput = document.getElementById('careerInsightsOutput');
-                     const prompt = `Dr. Emrah Zarifoglu's career journey includes a PhD in Operations Research at UT Austin, early work in semiconductor simulation at AMD & SEMATECH, a role in cloud analytics at Gravitant, leading Data Science programs at IBM, serving as an Adjunct Professor at UT Austin, heading R&D for Cloud and AI/ML at Applied Materials, and currently serving as Director of AI in the Digital Enablement Group at Applied Materials. Based on this trajectory, what are 2-3 key insights or pieces of advice an aspiring R&D leader or someone interested in a similar high-tech career path could draw? Present as a short, inspiring paragraph or bullet points.`;
-                     generateGeminiApiText(prompt, careerInsightsOutput);
-                     this.style.display = 'none';
-                 });
-             }
  
          });
      </script>
